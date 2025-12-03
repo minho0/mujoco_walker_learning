@@ -12,4 +12,4 @@ task 2.
 	- learning by train_energy.py
 	- testing by test_energy.py
 
-< Please update the directory paths on the code to match your local machine >
+" Please update the directory paths on the code to match your local machine "
